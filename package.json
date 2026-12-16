@@ -1,0 +1,16 @@
+{
+  "name": "projeto_codeceptjs",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "codeceptjs run"
+  },
+  "devDependencies": {
+    "codeceptjs": "^4.2.10",
+    "playwright": "^1.66.0"
+  }
+}

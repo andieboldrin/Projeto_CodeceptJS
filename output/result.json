@@ -1,0 +1,513 @@
+{
+  "hasFailed": false,
+  "stats": {
+    "passes": 4,
+    "failures": 0,
+    "tests": 4,
+    "pending": 0,
+    "failedHooks": 0,
+    "start": "2026-12-16T01:09:21.570Z",
+    "end": "2026-12-16T01:09:30.991Z",
+    "duration": 9421
+  },
+  "duration": 9710,
+  "tests": [
+    {
+      "opts": {},
+      "tags": [
+        "@sucesso"
+      ],
+      "uid": "Mxa8cEi_qj6RQFQ9anhLrMuyIRi8MCvHlgluoG1MnH",
+      "retries": -1,
+      "title": "Login com sucesso @sucesso",
+      "state": "passed",
+      "notes": [],
+      "meta": {
+        "browser": "chromium",
+        "browserVersion": "160.0.8195.19",
+        "windowSize": "1280x720"
+      },
+      "artifacts": [],
+      "duration": 2495,
+      "parent": {
+        "title": "login",
+        "file": "/Users/andieboldrin/Documents/Projeto_CodeceptJS/tests/login_test.js"
+      },
+      "steps": [
+        {
+          "opts": {},
+          "title": "amOnPage",
+          "args": [
+            "http://automationpratice.com.br/"
+          ],
+          "humanizedArgs": "\"http://automationpratice.com.br/\"",
+          "status": "success",
+          "startTime": 1797383363911,
+          "endTime": 1797383364958,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForVisible",
+          "args": [
+            "a[href=\"/login\"]:visible",
+            "20"
+          ],
+          "humanizedArgs": "\"a[href=\"/login\"]:visible\", 20",
+          "status": "success",
+          "startTime": 1797383364958,
+          "endTime": 1797383365107,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "click",
+          "args": [
+            "a[href=\"/login\"]:visible"
+          ],
+          "humanizedArgs": "\"a[href=\"/login\"]:visible\"",
+          "status": "success",
+          "startTime": 1797383365107,
+          "endTime": 1797383365526,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "seeInCurrentUrl",
+          "args": [
+            "/login"
+          ],
+          "humanizedArgs": "\"/login\"",
+          "status": "success",
+          "startTime": 1797383365526,
+          "endTime": 1797383365528,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForText",
+          "args": [
+            "Login",
+            "10"
+          ],
+          "humanizedArgs": "\"Login\", 10",
+          "status": "success",
+          "startTime": 1797383365528,
+          "endTime": 1797383365632,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "fillField",
+          "args": [
+            "#user",
+            "andieboldrin@gmail.com"
+          ],
+          "humanizedArgs": "\"#user\", \"andieboldrin@gmail.com\"",
+          "status": "success",
+          "startTime": 1797383365632,
+          "endTime": 1797383366049,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "fillField",
+          "args": [
+            "#password",
+            "123456"
+          ],
+          "humanizedArgs": "\"#password\", \"123456\"",
+          "status": "success",
+          "startTime": 1797383366049,
+          "endTime": 1797383366251,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "click",
+          "args": [
+            "#btnLogin"
+          ],
+          "humanizedArgs": "\"#btnLogin\"",
+          "status": "success",
+          "startTime": 1797383366251,
+          "endTime": 1797383366392,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForText",
+          "args": [
+            "Login realizado",
+            "3"
+          ],
+          "humanizedArgs": "\"Login realizado\", 3",
+          "status": "success",
+          "startTime": 1797383366392,
+          "endTime": 1797383366395,
+          "parent": {}
+        }
+      ]
+    },
+    {
+      "opts": {},
+      "tags": [
+        "@só email"
+      ],
+      "uid": "PXp3zVMoBuwC4_3vbMRJrWynSZnz9huNY8KpwYAWhs",
+      "retries": -1,
+      "title": "Tentando Logar digitando apenas o e-mail @só email",
+      "state": "passed",
+      "notes": [],
+      "meta": {
+        "browser": "chromium",
+        "browserVersion": "160.0.8195.19",
+        "windowSize": "1280x720"
+      },
+      "artifacts": [],
+      "duration": 1676,
+      "parent": {
+        "title": "login",
+        "file": "/Users/andieboldrin/Documents/Projeto_CodeceptJS/tests/login_test.js"
+      },
+      "steps": [
+        {
+          "opts": {},
+          "title": "amOnPage",
+          "args": [
+            "http://automationpratice.com.br/"
+          ],
+          "humanizedArgs": "\"http://automationpratice.com.br/\"",
+          "status": "success",
+          "startTime": 1797383366464,
+          "endTime": 1797383367042,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForVisible",
+          "args": [
+            "a[href=\"/login\"]:visible",
+            "20"
+          ],
+          "humanizedArgs": "\"a[href=\"/login\"]:visible\", 20",
+          "status": "success",
+          "startTime": 1797383367042,
+          "endTime": 1797383367195,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "click",
+          "args": [
+            "a[href=\"/login\"]:visible"
+          ],
+          "humanizedArgs": "\"a[href=\"/login\"]:visible\"",
+          "status": "success",
+          "startTime": 1797383367195,
+          "endTime": 1797383367472,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "seeInCurrentUrl",
+          "args": [
+            "/login"
+          ],
+          "humanizedArgs": "\"/login\"",
+          "status": "success",
+          "startTime": 1797383367473,
+          "endTime": 1797383367475,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForText",
+          "args": [
+            "Login",
+            "10"
+          ],
+          "humanizedArgs": "\"Login\", 10",
+          "status": "success",
+          "startTime": 1797383367475,
+          "endTime": 1797383367575,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "fillField",
+          "args": [
+            "#user",
+            "andieboldrin@gmail.com"
+          ],
+          "humanizedArgs": "\"#user\", \"andieboldrin@gmail.com\"",
+          "status": "success",
+          "startTime": 1797383367575,
+          "endTime": 1797383367997,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "click",
+          "args": [
+            "#btnLogin"
+          ],
+          "humanizedArgs": "\"#btnLogin\"",
+          "status": "success",
+          "startTime": 1797383367997,
+          "endTime": 1797383368133,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForText",
+          "args": [
+            "Senha inválida",
+            "3"
+          ],
+          "humanizedArgs": "\"Senha inválida\", 3",
+          "status": "success",
+          "startTime": 1797383368133,
+          "endTime": 1797383368138,
+          "parent": {}
+        }
+      ]
+    },
+    {
+      "opts": {},
+      "tags": [
+        "@sem nada"
+      ],
+      "uid": "8Si7JZzF9b2p6X_DEMchjklwic8d5QSiP7kUi0knEW",
+      "retries": -1,
+      "title": "Tentando logar sem digitar e-mail e senha @sem nada",
+      "state": "passed",
+      "notes": [],
+      "meta": {
+        "browser": "chromium",
+        "browserVersion": "160.0.8195.19",
+        "windowSize": "1280x720"
+      },
+      "artifacts": [],
+      "duration": 1247,
+      "parent": {
+        "title": "login",
+        "file": "/Users/andieboldrin/Documents/Projeto_CodeceptJS/tests/login_test.js"
+      },
+      "steps": [
+        {
+          "opts": {},
+          "title": "amOnPage",
+          "args": [
+            "http://automationpratice.com.br/"
+          ],
+          "humanizedArgs": "\"http://automationpratice.com.br/\"",
+          "status": "success",
+          "startTime": 1797383368209,
+          "endTime": 1797383368818,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForVisible",
+          "args": [
+            "a[href=\"/login\"]:visible",
+            "20"
+          ],
+          "humanizedArgs": "\"a[href=\"/login\"]:visible\", 20",
+          "status": "success",
+          "startTime": 1797383368818,
+          "endTime": 1797383368973,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "click",
+          "args": [
+            "a[href=\"/login\"]:visible"
+          ],
+          "humanizedArgs": "\"a[href=\"/login\"]:visible\"",
+          "status": "success",
+          "startTime": 1797383368973,
+          "endTime": 1797383369212,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "seeInCurrentUrl",
+          "args": [
+            "/login"
+          ],
+          "humanizedArgs": "\"/login\"",
+          "status": "success",
+          "startTime": 1797383369212,
+          "endTime": 1797383369213,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForText",
+          "args": [
+            "Login",
+            "10"
+          ],
+          "humanizedArgs": "\"Login\", 10",
+          "status": "success",
+          "startTime": 1797383369213,
+          "endTime": 1797383369316,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "click",
+          "args": [
+            "#btnLogin"
+          ],
+          "humanizedArgs": "\"#btnLogin\"",
+          "status": "success",
+          "startTime": 1797383369316,
+          "endTime": 1797383369449,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForText",
+          "args": [
+            "E-mail inválido",
+            "3"
+          ],
+          "humanizedArgs": "\"E-mail inválido\", 3",
+          "status": "success",
+          "startTime": 1797383369449,
+          "endTime": 1797383369454,
+          "parent": {}
+        }
+      ]
+    },
+    {
+      "opts": {},
+      "tags": [
+        "@só senha"
+      ],
+      "uid": "CBR0nUQRmHJDuItifzT3DTWf57lpjhgvVU62n0Faz1",
+      "retries": -1,
+      "title": "Tentando Logar digitando apenas a senha @só senha",
+      "state": "passed",
+      "notes": [],
+      "meta": {
+        "browser": "chromium",
+        "browserVersion": "160.0.8195.19",
+        "windowSize": "1280x720"
+      },
+      "artifacts": [],
+      "duration": 1466,
+      "parent": {
+        "title": "login",
+        "file": "/Users/andieboldrin/Documents/Projeto_CodeceptJS/tests/login_test.js"
+      },
+      "steps": [
+        {
+          "opts": {},
+          "title": "amOnPage",
+          "args": [
+            "http://automationpratice.com.br/"
+          ],
+          "humanizedArgs": "\"http://automationpratice.com.br/\"",
+          "status": "success",
+          "startTime": 1797383369523,
+          "endTime": 1797383370139,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForVisible",
+          "args": [
+            "a[href=\"/login\"]:visible",
+            "20"
+          ],
+          "humanizedArgs": "\"a[href=\"/login\"]:visible\", 20",
+          "status": "success",
+          "startTime": 1797383370139,
+          "endTime": 1797383370297,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "click",
+          "args": [
+            "a[href=\"/login\"]:visible"
+          ],
+          "humanizedArgs": "\"a[href=\"/login\"]:visible\"",
+          "status": "success",
+          "startTime": 1797383370297,
+          "endTime": 1797383370584,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "seeInCurrentUrl",
+          "args": [
+            "/login"
+          ],
+          "humanizedArgs": "\"/login\"",
+          "status": "success",
+          "startTime": 1797383370584,
+          "endTime": 1797383370585,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForText",
+          "args": [
+            "Login",
+            "10"
+          ],
+          "humanizedArgs": "\"Login\", 10",
+          "status": "success",
+          "startTime": 1797383370585,
+          "endTime": 1797383370657,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "fillField",
+          "args": [
+            "#password",
+            "123456"
+          ],
+          "humanizedArgs": "\"#password\", \"123456\"",
+          "status": "success",
+          "startTime": 1797383370657,
+          "endTime": 1797383370848,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "click",
+          "args": [
+            "#btnLogin"
+          ],
+          "humanizedArgs": "\"#btnLogin\"",
+          "status": "success",
+          "startTime": 1797383370849,
+          "endTime": 1797383370982,
+          "parent": {}
+        },
+        {
+          "opts": {},
+          "title": "waitForText",
+          "args": [
+            "E-mail inválido",
+            "3"
+          ],
+          "humanizedArgs": "\"E-mail inválido\", 3",
+          "status": "success",
+          "startTime": 1797383370982,
+          "endTime": 1797383370988,
+          "parent": {}
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
